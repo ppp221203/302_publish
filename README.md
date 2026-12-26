@@ -71,11 +71,11 @@ REPO/
 
 ## 📄 라이선스
 
-MIT License를 따릅니다. 자세한 내용은 [LICENSE](LICENSE.md) 파일을 확인하세요.
+MIT License를 따릅니다. 자세한 내용은 [LICENSE](https://mit-license.org/) 파일을 확인하세요.
 
 ## 📬 연락처
 
-**이름** · [GitHub](https://github.com/USERNAME) · your@email.com
+**이름** · [GitHub](https://github.com/ppp221203) · ppp821203@naver.com
 
 <div align="center">
 
