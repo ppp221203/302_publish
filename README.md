@@ -76,7 +76,7 @@ MIT License를 따릅니다. 자세한 내용은 [LICENSE](https://mit-license.o
 
 ## 📬 연락처
 
-**이름** · [GitHub](https://github.com/ppp221203) · ppp821203@naver.com
+**이름** · [GitHub](https://github.com/ppp221203) · github@github.com
 
 <div align="center">
 
