@@ -1,19 +1,5 @@
 <!-- 사용법: USERNAME, REPO, 프로젝트 이름 등을 본인 것으로 바꾸고, 필요 없는 섹션은 지우세요. -->
 
-<div align="center">
-
-# 🚀 프로젝트 이름
-
-**한 줄로 설명하는 이 프로젝트의 핵심 가치**
-
-![Stars](https://img.shields.io/github/stars/USERNAME/REPO?style=for-the-badge)
-![Forks](https://img.shields.io/github/forks/USERNAME/REPO?style=for-the-badge)
-![Issues](https://img.shields.io/github/issues/USERNAME/REPO?style=for-the-badge)
-![License](https://img.shields.io/github/license/USERNAME/REPO?style=for-the-badge)
-
-[데모 보기](https://USERNAME.github.io/REPO) · [버그 제보](https://github.com/USERNAME/REPO/issues) · [기능 제안](https://github.com/USERNAME/REPO/issues)
-
-</div>
 
 ---
 
