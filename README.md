@@ -24,7 +24,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-[SUB]
+[SUB](SUB.md)
 [이미지갤러리](./image-gallery1/index.html)
 
 ## 🏁 시작하기
@@ -69,7 +69,7 @@ REPO/
 
 ## 📄 라이선스
 
-MIT License를 따릅니다. 자세한 내용은 [LICENSE](LICENSE) 파일을 확인하세요.
+MIT License를 따릅니다. 자세한 내용은 [LICENSE](LICENSE.md) 파일을 확인하세요.
 
 ## 📬 연락처
 
