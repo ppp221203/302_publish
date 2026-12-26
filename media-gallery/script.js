@@ -74,6 +74,7 @@ function render() {
       })
     : [...folders].map(([name, list]) =>
         card('#' + encodeURIComponent(name), name, list[0], name, `전체 ${list.length}장 보기`));
+  $('grid').classList.toggle('list', Boolean(files));
   $('grid').replaceChildren(...cards);
 }
 
