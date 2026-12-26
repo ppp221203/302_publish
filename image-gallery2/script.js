@@ -63,7 +63,7 @@ function render() {
   const folder = decodeURIComponent(location.hash.slice(1));
   const files = folders.get(folder);
   $('back').hidden = !files;
-  $('title').textContent = files ? folder : 'Media Gallery';
+  $('title').textContent = files ? folder : '이미지 갤러리';
   $('status').textContent = folders.size ? '' : '표시할 이미지가 없습니다. 하위 폴더에 이미지를 추가하세요.';
 
   const cards = files
