@@ -1,3 +1,56 @@
-remote_theme: pages-themes/cayman@v0.2.0
+# ==========================================
+# GitHub Pages (Jekyll) 설정
+# USERNAME, REPO를 본인 것으로 바꾸세요.
+# ==========================================
+
+# 사이트 기본 정보
+title: "프로토타입"
+description: "한 줄로 설명하는 이 프로젝트의 핵심 가치"
+lang: ko-KR
+author:
+  name: "작성자"
+
+# 주소
+# 프로젝트 저장소: baseurl "/REPO"
+# USERNAME.github.io 저장소: baseurl ""
+url: "https://ppp821203.github.io"
+baseurl: "/302_publish"
+
+# 테마 (다른 후보: jekyll-theme-minimal, jekyll-theme-slate, minima)
+theme: jekyll-theme-cayman
+show_downloads: true   # Cayman 테마의 zip/tar.gz 다운로드 버튼
+
+# 플러그인 (GitHub Pages 지원 목록)
 plugins:
-  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-relative-links
+  - jekyll-readme-index
+
+# .md 링크를 웹페이지 링크로 자동 변환
+relative_links:
+  enabled: true
+  collections: true
+
+# 마크다운
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# 시간대
+timezone: Asia/Seoul
+
+# 빌드에서 제외할 항목
+exclude:
+  - node_modules/
+  - vendor/
+  - src/
+  - package.json
+  - package-lock.json
+  - Gemfile
+  - Gemfile.lock
+
+# Google Analytics를 쓸 때만 주석 해제
+# google_analytics: G-XXXXXXXXXX
