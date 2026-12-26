@@ -1,3 +1,5 @@
-remote_theme: pages-themes/slate@v0.2.0
+title: 302_publish
+description: GitHub Pages 샘플 문서 및 배포 페이지
+remote_theme: pages-themes/cayman@v0.2.0
 plugins:
   - jekyll-remote-theme
